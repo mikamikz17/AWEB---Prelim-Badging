@@ -1,0 +1,25 @@
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5">
+      Join our Research Conferences around the Globe!
+    </h2>
+
+    <div class="row g-4">
+      <div class="col-md-3" *ngFor="let location of locations">
+        <div class="card h-100 shadow-sm">
+          <img
+            [src]="location.image"
+            class="card-img-top"
+            alt="{{ location.city }}"
+          />
+
+          <div class="card-body text-center">
+            <h5 class="card-title">{{ location.city }}</h5>
+            <p class="card-text">{{ location.description }}</p>
+            <span class="fw-bold">{{ location.field }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

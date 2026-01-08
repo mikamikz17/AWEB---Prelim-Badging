@@ -1,0 +1,55 @@
+<!-- PARTNERS INTRO BANNER -->
+<section class="partners-intro text-center text-white">
+  <div class="container">
+    <p class="lead mb-4">
+      You can achieve a very impressive effect by using our animated navbar...
+    </p>
+    <button class="btn btn-success btn-lg">
+      Become a Sponsor
+    </button>
+  </div>
+</section>
+
+<!-- PARTNERS TABLE -->
+<section class="py-5">
+  <div class="container">
+    <h3 class="text-center mb-4">Below are our Corporate Partners</h3>
+
+    <table class="table table-striped table-bordered align-middle text-center">
+      <thead class="table-dark">
+        <tr>
+          <th>Company</th>
+          <th>Trademark</th>
+          <th>Sponsorship</th>
+          <th>Website</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let partner of partners">
+          <td>{{ partner.name }}</td>
+
+          <td>
+            <img
+              [src]="partner.logo"
+              [alt]="partner.name"
+              class="partner-logo"
+            />
+          </td>
+
+          <td>{{ partner.level }}</td>
+
+          <td>
+            <a
+              [href]="partner.link"
+              target="_blank"
+              class="btn btn-outline-primary btn-sm"
+            >
+              View website
+            </a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>

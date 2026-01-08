@@ -1,0 +1,137 @@
+/* ===== GLOBAL SECTION WRAPPER ===== */
+.section {
+  padding: 60px 20px;
+}
+
+/* ===== HERO SECTION (FIXED & CONSISTENT) ===== */
+.hero {
+  height: 420px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 80px; /* offset fixed navbar */
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+
+  background-color: #fff;
+  border-bottom: 1px solid #e5e5e5;
+
+  padding: 10px 40px;
+  display: flex;
+  align-items: center;
+}
+
+.navbar .nav-link {
+  margin-right: 25px;
+  color: #333;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.navbar .nav-link:hover {
+  color: #007bff;
+}
+
+
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.hero-content {
+  position: relative;
+  text-align: center;
+  color: #fff;
+  max-width: 900px;
+  padding: 20px;
+}
+
+.hero-content h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* OFFSET FIXED NAVBAR (SAFE) */
+.page-offset {
+  padding-top: 90px;
+}
+
+/* HERO SECTION */
+.hero {
+  height: 420px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+}
+
+.hero-content {
+  position: relative;
+  text-align: center;
+  color: white;
+  max-width: 900px;
+  padding: 20px;
+}
+
+.hero-content h1 {
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.hero-content p {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+
+/* ===== MAIN BUTTON ===== */
+.btn-main {
+  margin-top: 20px;
+  padding: 12px 30px;
+  border: 1px solid #fff;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn-main:hover {
+  background: white;
+  color: #000;
+}
+
+/* ===== CONTENT BELOW HERO ===== */
+.content-box {
+  max-width: 900px;
+  margin: 40px auto;
+  line-height: 1.7;
+}
